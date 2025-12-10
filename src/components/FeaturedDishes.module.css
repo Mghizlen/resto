@@ -1,0 +1,47 @@
+.featured-dishes {
+  padding: 6rem 2rem;
+  background-color: var(--muted);
+}
+
+.featured-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.dishes-scroll {
+  display: flex;
+  gap: 2rem;
+  overflow-x: auto;
+  padding: 2rem 0;
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: var(--primary) var(--secondary);
+}
+
+.dishes-scroll::-webkit-scrollbar {
+  height: 8px;
+}
+
+.dishes-scroll::-webkit-scrollbar-track {
+  background: var(--secondary);
+  border-radius: 10px;
+}
+
+.dishes-scroll::-webkit-scrollbar-thumb {
+  background: var(--primary);
+  border-radius: 10px;
+}
+
+.dish-item {
+  flex: 0 0 350px;
+}
+
+@media (max-width: 768px) {
+  .featured-dishes {
+    padding: 4rem 1.5rem;
+  }
+
+  .dish-item {
+    flex: 0 0 280px;
+  }
+}

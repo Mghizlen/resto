@@ -1,0 +1,64 @@
+.dish-card {
+  background-color: var(--card);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  border: 1px solid var(--secondary);
+}
+
+.dish-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.dish-image {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.dish-content {
+  padding: 1.5rem;
+}
+
+.dish-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  margin-bottom: 0.8rem;
+}
+
+.dish-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem;
+  color: var(--foreground);
+  margin: 0;
+}
+
+.dish-price {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.dish-description {
+  color: var(--muted-foreground);
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.dish-tags {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.dish-tag {
+  padding: 0.3rem 0.8rem;
+  background-color: var(--accent);
+  color: var(--accent-foreground);
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}

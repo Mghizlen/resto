@@ -1,0 +1,101 @@
+.menu-page {
+  padding-top: 80px;
+  min-height: 100vh;
+  background-color: var(--background);
+}
+
+.menu-header {
+  padding: 4rem 2rem;
+  text-align: center;
+  background-color: var(--muted);
+}
+
+.menu-header h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+  color: var(--foreground);
+}
+
+.menu-header p {
+  font-size: 1.2rem;
+  color: var(--muted-foreground);
+}
+
+.menu-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+}
+
+.category-filters {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 4rem;
+}
+
+.category-btn {
+  padding: 0.8rem 2rem;
+  background-color: var(--secondary);
+  color: var(--secondary-foreground);
+  border: 2px solid transparent;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.category-btn:hover {
+  border-color: var(--primary);
+  transform: translateY(-2px);
+}
+
+.category-btn.active {
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+}
+
+.menu-items {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 2.5rem;
+}
+
+.chef-special-section {
+  margin-top: 5rem;
+  padding: 4rem;
+  background-color: var(--accent);
+  border-radius: 16px;
+  text-align: center;
+}
+
+.chef-special-section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  color: var(--accent-foreground);
+  margin-bottom: 2rem;
+}
+
+@media (max-width: 768px) {
+  .menu-page {
+    padding-top: 70px;
+  }
+
+  .menu-header h1 {
+    font-size: 2.5rem;
+  }
+
+  .menu-container {
+    padding: 3rem 1.5rem;
+  }
+
+  .menu-items {
+    grid-template-columns: 1fr;
+  }
+
+  .chef-special-section {
+    padding: 2rem;
+  }
+}
